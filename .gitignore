@@ -16,3 +16,9 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+dist/
+node_modules/.vite/
+test-results/
+playwright-report/
+*.local
+test/e2e-export.png
